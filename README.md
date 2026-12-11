@@ -121,7 +121,6 @@ When reporting a crash, set `debug_log 1`, reproduce the crash, and include `deb
 
 ## Known issues
 
-- Videos (Rockstar logo, title-screen attract video) are software-decoded with FFmpeg and play with sound. They need `assets/movies/` from the APK; without it they are skipped.
 - The loading phase shows a black screen for about 20 seconds before the first image.
 - Shadows work at level `1` (Low). Level `2` (Medium) runs at about 8 fps and level `3` is untested. They are off by default.
 - Frame rate is 55-60 fps at 1080p. A few short stalls remain the first time the game shows a new area (shaders are compiled on first use; the cache in `shader_cache/` makes later visits smoother), and one longer stall can happen when a new area's resources load from the SD card.
