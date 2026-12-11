@@ -1,0 +1,19 @@
+# Never publish: game-derived / proprietary
+sd_card/
+icon.jpg
+*.apk
+*.so
+*.obb
+
+# Internal notes
+PORTING_PLAN.md
+SHADOWS_HANDOFF.md
+
+# Build outputs and local junk
+build/
+*.elf
+*.nro
+*.nacp
+*.whl
+logs/
+spikes/

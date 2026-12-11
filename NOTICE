@@ -1,0 +1,45 @@
+Bully NX2 - third-party notices
+
+Bully NX2 itself is MIT-licensed (see LICENSE). The code in this repository
+descends from the Switch 1 Bully port and keeps its original copyright lines
+(Andy Nguyen, fgsfds, givethesourceplox).
+
+The build links the following third-party components. Their licenses apply to
+those components, and the full license texts ship with each library.
+
+  Component      License        Notes
+  -------------  -------------  -------------------------------------------
+  libkaihen      ISC            kaiHEN runtime library (libkaihen/ only; the
+                                rest of the kaiHEN repo is GPL-2.0-only and
+                                is NOT linked into this program).
+                                Copyright (c) 2026 kaiHEN contributors.
+  ounce-devkit   MIT            libounce_core and the OunceVK toolchain.
+                                Copyright (c) 2026 the ounce-devkit contributors.
+  OpenAL Soft    LGPL-2.1+      Statically linked. The complete source of this
+                                program is published so it can be relinked
+                                against a modified OpenAL Soft.
+  SDL2           zlib           Copyright (c) Sam Lantinga and contributors.
+  zlib           zlib           Copyright (c) Jean-loup Gailly and Mark Adler.
+  minizip        zlib           Copyright (c) Gilles Vollant and contributors.
+  zstd           BSD-3-Clause   Copyright (c) Meta Platforms, Inc. and affiliates.
+                  (or GPL-2.0)  Used here under BSD-3-Clause.
+
+ISC license text (libkaihen):
+
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+Game content
+
+Bully is a trademark and copyright of Rockstar Games / Take-Two Interactive.
+This project contains no game code or assets. You must supply your own legally
+obtained copy of the Android game files.
