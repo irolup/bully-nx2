@@ -69,7 +69,7 @@ GL_LIBS := -lEGL
 
 # -lounce_core = libounce without mimalloc: keeps newlib malloc so the custom
 # __libnx_initheap in main.c (newlib heap / .so region split) stays valid.
-LIBS	:= -lopenal -lSDL2 $(GL_LIBS) -lkaihen -lminizip -lz -lzstd -lounce_core -lm
+LIBS	:= -lopenal -lSDL2 $(GL_LIBS) -lkaihen -lavformat -lavcodec -lswresample -lavutil -ldav1d -lbz2 -lminizip -lz -lzstd -lounce_core -lm
 
 #---------------------------------------------------------------------------------
 # list of directories containing libraries, this must be the top level containing

@@ -20,6 +20,7 @@
 #include "hooks.h"
 #include "imports.h"
 #include "zip_fs.h"
+#include "movie_patch.h"
 #include "nro_image.h"
 #include "crash_handler.h"
 #include "thread_sampler.h"
@@ -189,7 +190,7 @@ int main(void)
   patch_openal();
   // patch_opengl();
   patch_game();
-  // patch_movie();
+  patch_movie();
 
   // can't set it in the initializer because it's not constant
   stderr_fake = stderr;

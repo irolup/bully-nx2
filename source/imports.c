@@ -1684,6 +1684,7 @@ EGLBoolean eglSwapBuffers_wrapper(EGLDisplay dpy, EGLSurface surface)
   g_egl_swap_count++;
   struct timespec sb0, sb1;
   clock_gettime(CLOCK_MONOTONIC, &sb0);
+  { extern void movie_draw_frame(void); movie_draw_frame(); }
   ok = eglSwapBuffers(g_egl_display, g_egl_surface);
   clock_gettime(CLOCK_MONOTONIC, &sb1);
   g_swap_block_ms += (sb1.tv_sec - sb0.tv_sec) * 1000.0 + (sb1.tv_nsec - sb0.tv_nsec) / 1e6;

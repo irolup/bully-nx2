@@ -21,8 +21,16 @@ those components, and the full license texts ship with each library.
   SDL2           zlib           Copyright (c) Sam Lantinga and contributors.
   zlib           zlib           Copyright (c) Jean-loup Gailly and Mark Adler.
   minizip        zlib           Copyright (c) Gilles Vollant and contributors.
+  FFmpeg         GPL-2.0+       libavformat/avcodec/swresample/avutil from the
+                                devkitPro portlibs (that build is GPL-enabled).
+                                Used to play the game's intro/attract videos.
+  dav1d, bzip2   BSD            Linked as dependencies of FFmpeg.
   zstd           BSD-3-Clause   Copyright (c) Meta Platforms, Inc. and affiliates.
                   (or GPL-2.0)  Used here under BSD-3-Clause.
+
+Because the FFmpeg build is GPL-2.0-or-later, the compiled bully_nx2.nro as a
+whole is distributed under the terms of the GPL (v2 or later). The source code
+in this repository stays MIT-licensed; its complete source is published here.
 
 ISC license text (libkaihen):
 

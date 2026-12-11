@@ -2127,16 +2127,11 @@ void patch_game(void) {
   // (uintptr_t)ret0); hook_arm64(so_find_addr("_Z18OS_ServiceOpenLinkPKc"),
   // (uintptr_t)ret0);
 
-  // don't have movie playback yet
-  hook_arm64(so_find_addr("_Z12OS_MoviePlayPKcbbf"), (uintptr_t)ret0);
-  hook_arm64(so_find_addr("_Z12OS_MovieStopv"), (uintptr_t)ret0);
+  // OS_MoviePlay/Stop/IsPlaying/PlayinWindow are hooked in movie_patch.c
   hook_addr_ret0(
       so_find_addr("_Z20OS_MovieSetSkippableb")); // 4B func, inline ret0
   hook_addr_ret0(
       so_find_addr("_Z17OS_MovieTextScalei")); // 4B func, inline ret0
-  hook_arm64(so_find_addr("_Z17OS_MovieIsPlayingPi"), (uintptr_t)ret0);
-  hook_arm64(so_find_addr("_Z20OS_MoviePlayinWindowPKciiiibbf"),
-             (uintptr_t)ret0);
   hook_arm64(so_find_addr("_Z15OS_MovieSetTextPKcbb"), (uintptr_t)ret0);
   hook_arm64(so_find_addr("_Z13OS_MoviePauseb"), (uintptr_t)ret0);
   hook_addr_ret0(
