@@ -12,20 +12,12 @@ This is a **work in progress**. The game boots and is playable, but it is not fi
 - `givethesourceplox` for the Bully AArch64 Switch 1 port this is based on
 - The [ounce-devkit](https://github.com/ouncebrew/ounce-devkit) authors (libounce, OunceVK, kaiHEN), which make Switch 2 homebrew possible
 
-## Important
+## Requirements
 
 You must use **officially obtained** game files from your own copy of:
 
-- `Bully: Anniversary Edition`
-- Android version `v1.4.311`
-- with `arm64-v8a` libraries
-
-Do not distribute extracted APK contents with this project.
-
-## Requirements
-
-- A Nintendo Switch 2 that can run homebrew through **kaiHEN**.
-- Launch the `.nro` from kaiHEN's hbmenu as an **application with full memory access** (not in applet mode). The port uses kaiHEN's `ldr:ro` service to load the game libraries; without it, the port shows an error at startup.
+- `Bully: Anniversary Edition` Android version `v1.4.311`
+- A Nintendo Switch 2 with kaiHEN
 
 ## Installation
 
@@ -106,16 +98,6 @@ Then, in this folder:
 ```
 
 The build links libounce without its default allocator (`-lounce_core`), OunceVK's EGL/GLES (`-lEGL`) and kaiHEN's JIT/RO helpers (`-lkaihen`). SDL2, OpenAL, FFmpeg (video playback), minizip, zlib and zstd come from devkitPro's Switch portlibs.
-
-## Troubleshooting
-
-If the port fails very early:
-
-- make sure you launched it from kaiHEN's hbmenu as a full-memory application
-- make sure the APK is really `v1.4.311`
-- make sure the libraries came from `lib/arm64-v8a/`
-- make sure `libGame.so` was renamed to `libBully.so`
-- make sure `assets/data_0.zip` exists in the game folder
 
 When reporting a crash, set `debug_log 1`, reproduce the crash, and include `debug.log`, `sampler_a.log` and `sampler_b.log` from `sdmc:/switch/bully/` (they are overwritten on the next launch).
 
