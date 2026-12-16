@@ -4,7 +4,6 @@ Nintendo Switch 2 homebrew port/wrapper for the Android 64-bit release of **Bull
 
 This project does not reimplement the game. It loads the original Android native game library, patches it at runtime, and runs it inside a small compatibility layer. Graphics go through OpenGL ES 3.2 on Mesa Zink over OunceVK (Vulkan).
 
-This is a **work in progress**. The game boots and is playable, but it is not finished: see [Known issues](#known-issues).
 
 ## Credits
 
@@ -102,8 +101,6 @@ The build links libounce without its default allocator (`-lounce_core`), OunceVK
 When reporting a crash, set `debug_log 1`, reproduce the crash, and include `debug.log`, `sampler_a.log` and `sampler_b.log` from `sdmc:/switch/bully/` (they are overwritten on the next launch).
 
 ## Known issues
-
-- The loading phase shows a black screen for about 20 seconds before the first image.
 - Shadows work at level `1` (Low). Level `2` (Medium) runs at about 8 fps and level `3` is untested. They are off by default.
 - Frame rate is 55-60 fps at 1080p. A few short stalls remain the first time the game shows a new area (shaders are compiled on first use; the cache in `shader_cache/` makes later visits smoother), and one longer stall can happen when a new area's resources load from the SD card.
 - Some temporary workarounds inherited from the Switch 1 port are still in place and need proper fixes.
